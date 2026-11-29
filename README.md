@@ -1,330 +1,194 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070709,40:18181b,100:a3e635&height=220&section=header&text=Gowrav%20M&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Gowrav M GitHub Profile Banner" />
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=A3E635&center=true&vCenter=true&width=900&height=50&lines=Full-Stack+AI+Engineer;Building+Real-Time+Decision+Systems;AI+Agents+%E2%80%A2+Geospatial+Intelligence+%E2%80%A2+Security;React+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+PostgreSQL" alt="Typing introduction" />
-
-<p align="center">
-  <a href="https://github.com/Gowrav-M"><img src="https://img.shields.io/github/followers/Gowrav-M?style=for-the-badge&logo=github&color=a3e635&labelColor=070709" alt="GitHub followers" /></a>
-  <a href="mailto:gowravm21@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/systems-lab/hero.dark.svg">
+    <img alt="Gowrav M — Systems Lab. AI systems, agent security, developer infrastructure and geospatial intelligence." src="assets/systems-lab/hero.light.svg" width="100%">
+  </picture>
+  <p><a href="https://portfolio.gowrav.tech/"><strong>Portfolio</strong></a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/gowrav-m-516381312/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://x.com/Gowrav_M_">X</a> &nbsp; / &nbsp; <a href="mailto:gowravm21@gmail.com">Contact</a></p>
 </div>
 
----
+## About
 
-## 👋 About Me
+I'm Gowrav M, a Computer Science and Engineering (AI & ML) undergraduate at Maharaja Institute of Technology, Thandavapura, Mysuru (2024–2028). I build software that makes AI systems easier to inspect, operate and verify.
 
-I'm **Gowrav M**, an engineering student and builder interested in **AI systems, full-stack products, geospatial intelligence, and developer tooling**.
+My work spans reproducible developer tooling, runtime security for AI agents, geospatial analysis and applied full-stack engineering. I focus on working implementations, explicit constraints and evidence that others can reproduce.
 
-I like taking ambitious ideas beyond a demo: understanding the problem, designing the architecture, building the product, and tightening the reliability and security around it.
+## 01 / Flagship system
 
-- **Current interests:** agentic AI, AI safety and observability, geospatial systems, applied machine learning
-- **Building with:** TypeScript, React, Next.js, Python, Node.js, PostgreSQL, Supabase
-- **Exploring:** MCP ecosystems, model evaluation, retrieval and evidence pipelines, production engineering
-- **Based in:** India 🇮🇳
+### ContributorForge
+**Reproducible regression verification for open-source contributors.**
 
-> I value working software, inspectable evidence, and clear engineering trade-offs over inflated claims.
+<a href="https://github.com/Gowrav-M/contributorforge"><img src="assets/systems-lab/contributorforge.svg" alt="Illustrated ContributorForge workflow: issue, pinned source, approved Docker-isolated check, and portable evidence packet." width="100%"></a>
 
----
+A TypeScript CLI that turns GitHub issues and pull requests into reproducible contributor tasks. It pins exact source revisions, runs locally approved checks inside Docker, and produces evidence reports and task packets. The v0.4.0 pilot reproduced a reported URL-joining regression in ofetch; the result covers the recorded check and source revision, not a general security guarantee.
 
-## 🚀 Selected work
+[Repository](https://github.com/Gowrav-M/contributorforge) · [v0.4.0 on npm](https://www.npmjs.com/package/contributorforge) · [ofetch #648 reproduction evidence](https://github.com/Gowrav-M/contributorforge/blob/main/docs/pilots/ofetch-648.md)
 
-These projects are linked directly to their repositories so the implementation and documentation can be inspected.
+## 02 / Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛰️ SatQuery AI</h3>
-      <p><strong>Earth-observation visual question answering and analysis.</strong></p>
-      <p>Explores satellite imagery workflows across optical and SAR data, deterministic raster measurements, scientific guardrails, and traceable evidence.</p>
-      <a href="https://github.com/Gowrav-M/satquery-ai-sih-2026-evidence">Evidence repository →</a>
+      <a href="https://github.com/Gowrav-M/neuralops-platform"><img src="https://raw.githubusercontent.com/Gowrav-M/neuralops-platform/main/docs/assets/desktop-dashboard.png" alt="NeuralOps operator console" width="100%"></a>
+      <h3>NeuralOps</h3>
+      <p><strong>AI agent runtime authorization</strong></p>
+      <p>Open-source control plane for scoped agent identities, human approvals, short-lived execution leases, revocation and evidence trails.</p>
+      <p><sub>React · FastAPI · authorization policies</sub></p>
+      <a href="https://github.com/Gowrav-M/neuralops-platform">Repository and local demo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🛡️ AgentOps Watchtower</h3>
-      <p><strong>Local-first observability and security for AI agents.</strong></p>
-      <p>Inspects MCP tool surfaces and runtime traces, builds risk evidence, and supports capability-policy workflows.</p>
-      <a href="https://github.com/Gowrav-M/agentops-watchtower">Repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌏 Bharat Pulse</h3>
-      <p><strong>Civic intelligence and geospatial monitoring.</strong></p>
-      <p>A public showcase for a platform focused on mapping civic signals and presenting data for operational analysis.</p>
-      <a href="https://github.com/Gowrav-M/bharat-pulse-showcase">Showcase repository →</a>
-      <br />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌱 EchoShare</h3>
-      <p><strong>Community-led environmental reporting.</strong></p>
-      <p>A full-stack sustainability application for geo-tagged pollution reports, community coordination, maps, and AI-assisted enrichment.</p>
-      <a href="https://github.com/Gowrav-M/EchoShare">Repository →</a>
+      <a href="https://gowrav.tech/"><img src="https://raw.githubusercontent.com/Gowrav-M/bharat-pulse-showcase/main/screenshots/map-view.png" alt="Bharat Pulse civic-signal satellite map" width="100%"></a>
+      <h3>Bharat Pulse</h3>
+      <p><strong>Civic intelligence and geospatial monitoring</strong></p>
+      <p>A deployed application for mapping infrastructure incidents, assessing signal risk and exploring civic data through a satellite-map interface.</p>
+      <p><sub>TypeScript · React · Supabase · geospatial analysis</sub></p>
+      <a href="https://gowrav.tech/">Live application</a> · <a href="https://github.com/Gowrav-M/bharat-pulse-showcase">Public showcase</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💸 Personal Finance Intelligence</h3>
-      <p><strong>Transaction intelligence and financial analytics.</strong></p>
-      <p>Explores transaction ingestion, classification, forecasting, anomaly detection, and conversational analysis.</p>
-      <a href="https://github.com/Gowrav-M/Personal-Finance-Management-System">Repository →</a>
+      <a href="https://github.com/Gowrav-M/satquery-ai-sih-2026-evidence"><img src="https://raw.githubusercontent.com/Gowrav-M/satquery-ai-sih-2026-evidence/main/demos/hero_01_water.png" alt="SatQuery AI water analysis demonstration" width="100%"></a>
+      <h3>SatQuery AI</h3>
+      <p><strong>Multi-sensor earth observation research</strong></p>
+      <p>Team STARFORGE's SIH 2026 submission: optical and SAR imagery analysis, deterministic raster measurements, resolution safeguards and traceable evidence.</p>
+      <p><sub>Sentinel-1/2 · VQA · remote sensing</sub></p>
+      <a href="https://github.com/Gowrav-M/satquery-ai-sih-2026-evidence">Research evidence</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Financial Autopilot</h3>
-      <p><strong>Privacy-first multi-agent finance prototype.</strong></p>
-      <p>A local Python and SQLite project for spending analysis, scenario simulation, and habit-oriented insights.</p>
-      <a href="https://github.com/Gowrav-M/financial-autopilot-agent">Repository →</a>
+      <a href="https://github.com/Gowrav-M/agentops-watchtower"><img src="https://raw.githubusercontent.com/Gowrav-M/agentops-watchtower/main/docs/assets/watchtower-report-preview.svg" alt="AgentOps Watchtower report with runtime risk and policy evidence" width="100%"></a>
+      <h3>AgentOps Watchtower</h3>
+      <p><strong>Runtime observability and capability controls</strong></p>
+      <p>Local-first tooling for MCP tool inspection, execution traces, capability policies, attack-path evidence and exportable security reports.</p>
+      <p><sub>TypeScript · MCP · OpenTelemetry</sub></p>
+      <a href="https://github.com/Gowrav-M/agentops-watchtower">Repository and proof demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gowrav-M/EchoShare"><img src="https://raw.githubusercontent.com/Gowrav-M/EchoShare/main/Results/Maps.jpeg" alt="EchoShare map-based environmental reporting" width="100%"></a>
+      <h3>EchoShare</h3>
+      <p><strong>Environmental reporting and coordination</strong></p>
+      <p>A hackathon-born full-stack MVP for geo-tagged pollution reports, community action and AI-assisted report enrichment.</p>
+      <p><sub>Next.js · PostgreSQL · Leaflet</sub></p>
+      <a href="https://github.com/Gowrav-M/EchoShare">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portfolio.gowrav.tech/"><img src="assets/systems-lab/product-studies.svg" alt="Illustrative 3D spatial planning and academic event operations" width="100%"></a>
+      <h3>Deployed applications</h3>
+      <p>Selected products with private implementations and publicly shared deployments.</p>
+      <p><strong>VenueFlow Studio</strong><br>AI-assisted 3D commercial-space planning and layout validation.</p>
+      <a href="https://venueflow-studio.vercel.app/">Explore VenueFlow</a>
+      <p><strong>Smart Attendance Operations</strong><br>Ongoing academic operations and attendance project.</p>
+      <a href="https://attendance.gowrav.tech/">Explore Smart Attendance</a>
+      <p><a href="https://portfolio.gowrav.tech/">View the full portfolio</a></p>
     </td>
   </tr>
 </table>
 
----
+## 03 / Engineering systems map
 
-## 🔐 Agent trust engineering
-
-I’m also exploring a connected set of focused tools around the security lifecycle of AI agents:
-
-| Project | Focus |
-| --- | --- |
-| [Agent Cognicheck](https://github.com/Gowrav-M/agent-cognicheck) | Pre-deployment checks for agent tools and skills |
-| [Agent SkillGuard](https://github.com/Gowrav-M/agent-skillguard) | Skill approval, integrity, and policy workflows |
-| [Agent Endpoint Doctor](https://github.com/Gowrav-M/agent-endpoint-doctor) | Endpoint diagnostics |
-| [Agent Trust Center](https://github.com/Gowrav-M/agent-trust-center) | Consolidated trust and evidence workflows |
-| [AgentOps Watchtower](https://github.com/Gowrav-M/agentops-watchtower) | Runtime observability and capability controls |
-
-See the [NeuralOps Platform](https://github.com/Gowrav-M/neuralops-platform) for related platform work.
-
----
-
-## Technology stack
-
-The stack below reflects technologies present across the public projects or actively explored in their implementations.
-
-<div align="center">
-
-**Application engineering**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,c,react,nextjs,nodejs,fastapi" alt="TypeScript, JavaScript, Python, C, React, Next.js, Node.js, FastAPI" />
-
-**Data and infrastructure**
-
-<img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,prisma,docker,linux,git,github,vercel" alt="PostgreSQL, Supabase, SQLite, Prisma, Docker, Linux, Git, GitHub, Vercel" />
-
-**AI, research and geospatial**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,googlecloud" alt="PyTorch, TensorFlow, Google Cloud" />
-
-</div>
-
-<p align="center">
-  <a href="https://github.com/Gowrav-M?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20repositories-18181b?style=flat-square&logo=github" alt="Explore all repositories" /></a>
-  <a href="https://github.com/Gowrav-M?tab=projects"><img src="https://img.shields.io/badge/Explore-GitHub%20Projects-18181b?style=flat-square&logo=github" alt="Explore GitHub Projects" /></a>
-</p>
-
-<sub>Technology logos indicate tools used or explored across the portfolio; they do not imply that every project uses the entire stack.</sub>
-
----
-
-## Engineering systems map
-
-A portfolio-level view of the main engineering domains and how the projects fit together.
+An overview of the problems I work on. The relationships are conceptual, not a claim of shared runtime integration across all repositories.
 
 ```mermaid
-flowchart TB
-    DEV["Gowrav M — Engineering Portfolio"]
-
-    DEV --> TRUST["Agent Trust & Runtime Governance"]
-    DEV --> GEO["Earth Observation & Civic Intelligence"]
-    DEV --> FIN["Financial Intelligence & Operations"]
-    DEV --> PROD["Interactive Products & Applied ML"]
-
-    subgraph TRUSTSYS["Trust lifecycle"]
-      T1["nim-doctor"]
-      T2["agent-endpoint-doctor"]
-      T3["agent-cognicheck"]
-      T4["agent-skillguard"]
-      T5["agentops-watchtower"]
-      T6["agent-trust-center"]
-      T7["NeuralOps Platform"]
-      T1 --> T6
-      T2 --> T6
-      T3 --> T6
-      T4 --> T6
-      T5 --> T6
-      T6 --> T7
-    end
-
-    subgraph GEOSYS["Geospatial intelligence"]
-      G1["SatQuery AI"]
-      G2["Bharat Pulse"]
-      G3["EchoShare"]
-    end
-
-    subgraph FINSYS["Financial systems"]
-      F1["Bloomberg Intelligence Terminal"]
-      F2["Personal Finance Intelligence"]
-      F3["Financial Autopilot"]
-      F4["FeeMatch Ops"]
-    end
-
-    subgraph PRODSYS["Product engineering"]
-      P1["VenueFlow Studio"]
-      P2["Smart Attendance Operations"]
-      P3["Applied ML experiments"]
-    end
-
-    TRUST --> TRUSTSYS
-    GEO --> GEOSYS
-    FIN --> FINSYS
-    PROD --> PRODSYS
+flowchart LR
+    A["Engineering systems"] --> B["Developer verification"]
+    A --> C["Agent trust & runtime governance"]
+    A --> D["Geospatial & applied AI"]
+    A --> E["Product engineering"]
+    B --> B1["ContributorForge"]
+    C --> C1["NeuralOps"]
+    C --> C2["AgentOps Watchtower"]
+    C --> C3["Agent Trust Center & specialist tools"]
+    D --> D1["SatQuery AI"]
+    D --> D2["Bharat Pulse"]
+    D --> D3["EchoShare"]
+    E --> E1["VenueFlow / Attendance"]
+    E --> E2["Finance & operations"]
 ```
 
----
-
-## Project portfolio
-
-The repository set is organized by the engineering problem each system addresses. Expand a track to inspect its projects and implementation focus.
-
 <details>
-<summary><strong>01 — Agent security, trust and governance</strong> · 6 repositories</summary>
+<summary><strong>Explore the developer security toolchain</strong></summary>
 
-| Project | Engineering focus |
+| Repository | Engineering focus |
 | --- | --- |
-| [Agent Trust Center](https://github.com/Gowrav-M/agent-trust-center) | Normalizes evidence from specialist tools into Markdown, HTML and JSON trust reports with CI gating |
-| [AgentOps Watchtower](https://github.com/Gowrav-M/agentops-watchtower) | MCP runtime observability, capability firewall, attack-path evidence and OpenTelemetry traces |
-| [Agent SkillGuard](https://github.com/Gowrav-M/agent-skillguard) | Skill supply-chain admission, provenance, SkillBOM, approval records and policy-as-code |
-| [Agent Cognicheck](https://github.com/Gowrav-M/agent-cognicheck) | Local-first cognitive security scans and attack harnesses for MCP tools and agent skills |
-| [Agent Endpoint Doctor](https://github.com/Gowrav-M/agent-endpoint-doctor) | Compatibility probes for chat, streaming, tool calls, JSON mode, responses and embeddings |
-| [NIM Doctor](https://github.com/Gowrav-M/nim-doctor) | NVIDIA NIM model readiness checks and reproducible endpoint evidence |
-
-**Platform extension:** [NeuralOps](https://github.com/Gowrav-M/neuralops-platform) explores scoped agent identities, approval workflows, short-lived authorization leases, revocation and operator controls.
+| [Agent Trust Center](https://github.com/Gowrav-M/agent-trust-center) | Consolidated trust evidence and CI gating |
+| [Agent SkillGuard](https://github.com/Gowrav-M/agent-skillguard) | Skill admission, provenance and approval |
+| [Agent Cognicheck](https://github.com/Gowrav-M/agent-cognicheck) | Local security scans and attack harnesses |
+| [Agent Endpoint Doctor](https://github.com/Gowrav-M/agent-endpoint-doctor) | Model endpoint compatibility probes |
+| [NIM Doctor](https://github.com/Gowrav-M/nim-doctor) | NVIDIA NIM readiness and endpoint evidence |
 
 </details>
 
 <details>
-<summary><strong>02 — Earth observation, geospatial and civic intelligence</strong> · 4 repositories</summary>
+<summary><strong>Explore other public projects and experiments</strong></summary>
 
-| Project | Engineering focus |
+| Repository | Engineering focus |
 | --- | --- |
-| [SatQuery AI — Evidence Dossier](https://github.com/Gowrav-M/satquery-ai-sih-2026-evidence) | Multi-sensor Sentinel-1/2 analysis, deterministic raster measurements, scientific guardrails and a cryptographic evidence graph |
-| [SatQuery AI — Application](https://github.com/Gowrav-M/satquery-ai) | Natural-language investigation over remote-sensing imagery with multimodal analysis workflows |
-| [Bharat Pulse — Public Showcase](https://github.com/Gowrav-M/bharat-pulse-showcase) | Civic signal monitoring, satellite map visualization, multi-source validation and geospatial analytics |
-| [EchoShare](https://github.com/Gowrav-M/EchoShare) | Geo-tagged environmental reporting, community coordination, maps and AI-assisted enrichment |
+| [Personal Finance Management System](https://github.com/Gowrav-M/Personal-Finance-Management-System) | Transaction intelligence, forecasting and anomaly detection |
+| [Financial Autopilot](https://github.com/Gowrav-M/financial-autopilot-agent) | Local-first, multi-agent financial analysis prototype |
+| [FeeMatch Ops](https://github.com/Gowrav-M/feematch-ops-local) | Explainable fee reconciliation and audit workflows |
+| [Machine Learning](https://github.com/Gowrav-M/Machine-learning) | Regression experiments |
+| [ML2](https://github.com/Gowrav-M/ML2) | Classification experiments |
+| [Autonomous Personal Finance AI](https://github.com/Gowrav-M/Autonomous-Personal-Finance-Al) | Linked AI Studio prototype |
+
+[Browse all public repositories](https://github.com/Gowrav-M?tab=repositories)
 
 </details>
 
-<details>
-<summary><strong>03 — Financial intelligence and operations</strong> · 4 repositories</summary>
+## 04 / Technology and practice
 
-| Project | Engineering focus |
+| Domain | Technologies used or explored in projects |
 | --- | --- |
-| [Bloomberg Intelligence Terminal](https://github.com/Gowrav-M/Bloomberg-v4) | Live market data, world directory, AI-assisted analysis and persistent financial workspaces |
-| [Personal Finance Intelligence System](https://github.com/Gowrav-M/Personal-Finance-Management-System) | Gmail transaction ingestion, classification, forecasting, anomaly detection and conversational analytics |
-| [Financial Autopilot Agent](https://github.com/Gowrav-M/financial-autopilot-agent) | Local-first multi-agent spending analysis, scenario simulation and habit insights |
-| [FeeMatch Ops](https://github.com/Gowrav-M/feematch-ops-local) | Explainable fee reconciliation, duplicate detection, audit trails and multi-tenant financial workflows |
+| Application engineering | TypeScript, JavaScript, React, Next.js, Node.js, Python, FastAPI |
+| Data and infrastructure | PostgreSQL, SQLite, Supabase, Prisma, Docker, Git, GitHub Actions, Vercel |
+| Applied AI and geospatial | Gemini, MCP, raster analysis, geospatial mapping, model evaluation |
+| Academic foundations | C and Java; core computer science and machine learning coursework |
+| AI-assisted development | GitHub Copilot, Claude Code, OpenAI Codex, Gemini, Replit Agent |
 
-</details>
+I use AI-assisted development tools as part of my workflow. The project documentation, reproducible checks and implementation details are the evidence of the work. The table describes project usage and study, not a claim of expert proficiency in every technology.
 
-<details>
-<summary><strong>04 — Product engineering, 3D systems and applied ML</strong> · 4 repositories</summary>
+## 05 / Contribution landscape
 
-| Project | Engineering focus |
-| --- | --- |
-| [VenueFlow Studio](https://github.com/Gowrav-M/venueflow-studio) | AI-assisted 3D commercial-space planning, layout constraints, safety checks and professional exports |
-| [Smart Attendance & Academic Operations](https://github.com/Gowrav-M/smart-attendance-ops) | Hardware-independent attendance architecture, offline event ingestion and deterministic finalization |
-| [Machine Learning — Regression](https://github.com/Gowrav-M/Machine-learning) | Exploratory analysis and simple/multiple linear regression |
-| [ML2 — Classification](https://github.com/Gowrav-M/ML2) | Iris classification, decision-tree training, evaluation and visualization |
-
-</details>
-
-<details>
-<summary><strong>Additional experiments</strong></summary>
-
-- [Autonomous Personal Finance AI](https://github.com/Gowrav-M/Autonomous-Personal-Finance-Al) — linked AI Studio prototype.
-- [All public repositories](https://github.com/Gowrav-M?tab=repositories) — browse the complete public project history.
-
-</details>
-
----
-
-## Live GitHub analytics
-
-These visual reports are generated from GitHub data and stored in this repository. They are self-hosted SVGs rather than third-party stats endpoints, and the workflow refreshes them automatically.
-
-<div align="center">
-
-<a href="https://github.com/Gowrav-M?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg" />
-    <img src="./assets/profile/overview.light.svg" alt="GitHub profile overview: contributions, repositories, stars and activity" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Gowrav-M?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/contributions.dark.svg" />
-    <img src="./assets/profile/contributions.light.svg" alt="GitHub contribution history and streak visualization" width="100%" />
-  </picture>
-</a>
-
-</div>
-
-<details>
-<summary><strong>Explore deeper activity visualizations</strong></summary>
-
-<div align="center">
-
-<a href="https://github.com/Gowrav-M?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/languages.dark.svg" />
-    <img src="./assets/profile/languages.light.svg" alt="Programming language treemap across public repositories" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Gowrav-M?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/repositories.dark.svg" />
-    <img src="./assets/profile/repositories.light.svg" alt="Repositories ranked by recent contribution activity" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Gowrav-M?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/composition.dark.svg" />
-    <img src="./assets/profile/composition.light.svg" alt="Contribution composition across commits, pull requests, issues and reviews" width="100%" />
-  </picture>
-</a>
-
-<a href="https://github.com/Gowrav-M?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rhythm.dark.svg" />
-    <img src="./assets/profile/rhythm.light.svg" alt="Contribution activity rhythm by weekday and month" width="100%" />
-  </picture>
-</a>
-
-</div>
-</details>
-
-<div align="center">
+Generated from GitHub activity data by the existing profile analytics workflow. The 3D landscape reflects contribution activity, not a measure of code quality or project adoption.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gowrav-M/Gowrav-M/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gowrav-M/Gowrav-M/output/github-snake.svg" />
-  <img alt="Animated GitHub contribution graph" src="https://raw.githubusercontent.com/Gowrav-M/Gowrav-M/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contributions.dark.svg">
+  <img src="assets/profile/contributions.light.svg" alt="Isometric contribution history and streak visualization" width="100%">
 </picture>
 
-</div>
+<details>
+<summary><strong>Explore detailed GitHub analytics</strong></summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/overview.dark.svg">
+  <img src="assets/profile/overview.light.svg" alt="GitHub overview analytics" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/languages.dark.svg">
+  <img src="assets/profile/languages.light.svg" alt="GitHub languages analytics" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/repositories.dark.svg">
+  <img src="assets/profile/repositories.light.svg" alt="GitHub repositories analytics" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/composition.dark.svg">
+  <img src="assets/profile/composition.light.svg" alt="GitHub composition analytics" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/rhythm.dark.svg">
+  <img src="assets/profile/rhythm.light.svg" alt="GitHub rhythm analytics" width="100%">
+</picture>
+
+</details>
 
 ---
 
-## Connect
-
 <div align="center">
-
-<a href="https://github.com/Gowrav-M"><img src="https://img.shields.io/badge/GitHub-Profile-18181b?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-<a href="mailto:gowravm21@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact" /></a>
-
-<br /><br />
-<sub>Engineered with curiosity. Documented with evidence. Improved continuously.</sub>
-
+  <strong>Gowrav M / Systems Lab</strong><br>
+  <sub>Mandya, Karnataka · Studying in Mysuru · India</sub><br>
+  <a href="https://portfolio.gowrav.tech/">Portfolio</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/gowrav-m-516381312/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://x.com/Gowrav_M_">X</a> &nbsp; / &nbsp; <a href="mailto:gowravm21@gmail.com">Email</a>
 </div>
