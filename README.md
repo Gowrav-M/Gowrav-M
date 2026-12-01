@@ -1,5 +1,5 @@
 <picture>
-  <img src="assets/profile-v5/about-3d.webp" alt="Hi, I'm Gowrav M. I build software and explore AI. CSE (AI & ML) student, Mandya, Karnataka. Animated code streams around a black hole." width="100%">
+  <img src="assets/profile-v6/portfolio-about.webp" alt="Hi, I’m Gowrav. I build. I explore AI. Computer Science & Engineering (AI & ML) student and independent builder. Animated black hole and flowing code." width="100%">
 </picture>
 
 <div align="center">
@@ -153,4 +153,3 @@ I also use tools like GitHub Copilot, Claude Code, Codex, Gemini and Replit Agen
 
 ---
 
-Mandya, Karnataka · Studying in Mysuru
