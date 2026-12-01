@@ -1,5 +1,5 @@
 <picture>
-  <img src="assets/profile-v6/portfolio-about.webp" alt="Hi, I’m Gowrav. I build. I explore AI. Computer Science & Engineering (AI & ML) student and independent builder. Animated black hole and flowing code." width="100%">
+  <img src="assets/profile-v7/about.webp" alt="Hi, I’m Gowrav. I build. I explore AI. Computer Science & Engineering (AI & ML) student and independent builder. Animated black hole and flowing code." width="100%">
 </picture>
 
 <div align="center">
