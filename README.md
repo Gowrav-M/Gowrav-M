@@ -1,14 +1,18 @@
 # Gowrav M
 
-CSE (AI & ML) student at Maharaja Institute of Technology, Thandavapura, Mysuru.
-
 [Portfolio](https://portfolio.gowrav.tech/) · [LinkedIn](https://www.linkedin.com/in/gowrav-m-516381312/) · [X](https://x.com/Gowrav_M_) · [Email](mailto:gowravm21@gmail.com)
 
 ## About me
 
-<img src="assets/profile-v3/code-vortex.webp" width="100%" alt="Animated code flowing into an amber-lit black hole">
+<img align="right" src="assets/profile-v3/code-vortex.webp" width="53%" alt="Animated code flowing into an amber-lit black hole">
 
-I work on web applications, AI tools and open-source projects. I'm interested in how software works and how to make it more useful and reliable.
+**I'm a CSE (AI & ML) student** at Maharaja Institute of Technology, Thandavapura, Mysuru.
+
+I build web applications, AI tools and open-source projects. I'm interested in how software works and how to make it more useful and reliable.
+
+<sub>Mandya, Karnataka, India · 2024–2028</sub>
+
+<br clear="all">
 
 ## Featured project · ContributorForge
 
