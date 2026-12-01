@@ -1,18 +1,15 @@
-# Gowrav M
+<picture>
+  <img src="assets/profile-v4/about-scene.webp" alt="Hi, I'm Gowrav M. I build software and explore AI. CSE (AI & ML) student, Mandya, Karnataka. Animated code streams around a black hole." width="100%">
+</picture>
 
-[Portfolio](https://portfolio.gowrav.tech/) · [LinkedIn](https://www.linkedin.com/in/gowrav-m-516381312/) · [X](https://x.com/Gowrav_M_) · [Email](mailto:gowravm21@gmail.com)
+<div align="center">
+  <a href="https://portfolio.gowrav.tech/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/gowrav-m-516381312/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/Gowrav_M_">X</a> &nbsp;·&nbsp;
+  <a href="mailto:gowravm21@gmail.com">Email</a>
+</div>
 
-## About me
-
-<img align="right" src="assets/profile-v3/code-vortex.webp" width="53%" alt="Animated code flowing into an amber-lit black hole">
-
-**I'm a CSE (AI & ML) student** at Maharaja Institute of Technology, Thandavapura, Mysuru.
-
-I build web applications, AI tools and open-source projects. I'm interested in how software works and how to make it more useful and reliable.
-
-<sub>Mandya, Karnataka, India · 2024–2028</sub>
-
-<br clear="all">
+I'm studying Computer Science and Engineering (AI & ML) at Maharaja Institute of Technology, Thandavapura, Mysuru. I build web apps, AI tools and open-source projects.
 
 ## Featured project · ContributorForge
 
