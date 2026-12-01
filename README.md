@@ -1,32 +1,20 @@
-<div align="center">
-  <img src="assets/profile-v2/hero.svg" alt="Hi, I'm Gowrav M. I build software, explore AI, and turn ideas into real projects." width="100%">
-  <p>
-    <a href="https://portfolio.gowrav.tech/"><strong>My portfolio ↗</strong></a> &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/gowrav-m-516381312/">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://x.com/Gowrav_M_">X</a> &nbsp;·&nbsp;
-    <a href="mailto:gowravm21@gmail.com">Email me</a>
-  </p>
-</div>
+# Gowrav M
 
-I'm a CSE (AI & ML) student at Maharaja Institute of Technology, Thandavapura, Mysuru. I enjoy building apps, experimenting with AI, and digging into how software actually works.
+CSE (AI & ML) student at Maharaja Institute of Technology, Thandavapura, Mysuru.
 
-Most of my projects start with a problem I'm curious about. I like taking an idea beyond a demo, testing it, and making it something people can use.
+[Portfolio](https://portfolio.gowrav.tech/) · [LinkedIn](https://www.linkedin.com/in/gowrav-m-516381312/) · [X](https://x.com/Gowrav_M_) · [Email](mailto:gowravm21@gmail.com)
+
+I work on web applications, AI tools and open-source projects. I'm interested in how software works and how to make it more useful and reliable.
 
 ## Featured project · ContributorForge
 
-**Can someone else reproduce the bug you just fixed?**
-
 ContributorForge is an open-source TypeScript CLI that helps developers turn GitHub issues and pull requests into repeatable checks. It runs tests against specific commits in Docker and saves the results so others can inspect them.
-
-<a href="https://github.com/Gowrav-M/contributorforge">
-  <img src="assets/profile-v2/contributorforge.svg" alt="ContributorForge: pick a bug, pin the code, run the check, compare results" width="100%">
-</a>
 
 I published v0.4.0 on npm and used it to reproduce a real URL-joining bug reported in ofetch.
 
 [Explore the code ↗](https://github.com/Gowrav-M/contributorforge) · [npm package ↗](https://www.npmjs.com/package/contributorforge) · [See the bug reproduction ↗](https://github.com/Gowrav-M/contributorforge/blob/main/docs/pilots/ofetch-648.md)
 
-## Things I've built
+## Projects
 
 <table>
   <tr>
@@ -78,7 +66,7 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
   </tr>
 </table>
 
-## Apps you can actually try
+## Live applications
 
 | Project | What it does | |
 | :--- | :--- | :--- |
@@ -87,7 +75,7 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
 | **Bharat Pulse** | Explore civic data, incidents and maps. | [Open app ↗](https://gowrav.tech/) |
 | **My portfolio** | See more of my projects and the things I'm learning. | [Visit ↗](https://portfolio.gowrav.tech/) |
 
-## What I'm working with
+## Tools and languages
 
 | Area | Tools and languages |
 | :--- | :--- |
@@ -121,7 +109,7 @@ I also use tools like GitHub Copilot, Claude Code, Codex, Gemini and Replit Agen
 
 </details>
 
-## My GitHub activity
+## GitHub activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contributions.dark.svg">
@@ -160,11 +148,4 @@ I also use tools like GitHub Copilot, Claude Code, Codex, Gemini and Replit Agen
 
 ---
 
-<div align="center">
-  <strong>Always learning, always building.</strong><br>
-  <sub>Gowrav M · Mandya, Karnataka · Studying in Mysuru</sub><br>
-  <a href="https://portfolio.gowrav.tech/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/gowrav-m-516381312/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://x.com/Gowrav_M_">X</a> &nbsp;·&nbsp;
-  <a href="mailto:gowravm21@gmail.com">Email</a>
-</div>
+Mandya, Karnataka · Studying in Mysuru
