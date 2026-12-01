@@ -4,6 +4,10 @@ CSE (AI & ML) student at Maharaja Institute of Technology, Thandavapura, Mysuru.
 
 [Portfolio](https://portfolio.gowrav.tech/) · [LinkedIn](https://www.linkedin.com/in/gowrav-m-516381312/) · [X](https://x.com/Gowrav_M_) · [Email](mailto:gowravm21@gmail.com)
 
+## About me
+
+<img src="assets/profile-v3/code-vortex.webp" width="100%" alt="Animated code flowing into an amber-lit black hole">
+
 I work on web applications, AI tools and open-source projects. I'm interested in how software works and how to make it more useful and reliable.
 
 ## Featured project · ContributorForge
