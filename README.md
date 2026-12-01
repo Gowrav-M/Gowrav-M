@@ -1,5 +1,5 @@
 <picture>
-  <img src="assets/profile-v4/about-scene.webp" alt="Hi, I'm Gowrav M. I build software and explore AI. CSE (AI & ML) student, Mandya, Karnataka. Animated code streams around a black hole." width="100%">
+  <img src="assets/profile-v5/about-3d.webp" alt="Hi, I'm Gowrav M. I build software and explore AI. CSE (AI & ML) student, Mandya, Karnataka. Animated code streams around a black hole." width="100%">
 </picture>
 
 <div align="center">
