@@ -9,13 +9,15 @@
   <a href="mailto:gowravm21@gmail.com">Email</a>
 </div>
 
-I'm studying Computer Science and Engineering (AI & ML) at Maharaja Institute of Technology, Thandavapura, Mysuru. I build web apps, AI tools and open-source projects.
+I'm a Computer Science and Engineering (AI & ML) student at Maharaja Institute of Technology, Thandavapura, Mysuru. I spend a lot of my time outside college building software and learning through projects.
+
+Lately, I've been working on AI agent security, open-source developer tools and apps that use real-world data. I like digging into how systems work and figuring out what's going wrong when they break.
 
 ## Featured project · ContributorForge
 
-ContributorForge is an open-source TypeScript CLI that helps developers turn GitHub issues and pull requests into repeatable checks. It runs tests against specific commits in Docker and saves the results so others can inspect them.
+I built ContributorForge to make it easier for open-source contributors to reproduce a bug and share their findings. It's a TypeScript CLI that checks out a specific Git commit, runs an approved test in Docker and saves the results in a report that someone else can inspect or rerun.
 
-I published v0.4.0 on npm and used it to reproduce a real URL-joining bug reported in ofetch.
+I published v0.4.0 on npm and used it to reproduce both URL-joining cases in ofetch issue #648. The linked write-up includes the exact source revision, actual and expected results, and instructions for running the check again.
 
 [Explore the code ↗](https://github.com/Gowrav-M/contributorforge) · [npm package ↗](https://www.npmjs.com/package/contributorforge) · [See the bug reproduction ↗](https://github.com/Gowrav-M/contributorforge/blob/main/docs/pilots/ofetch-648.md)
 
@@ -26,14 +28,14 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
     <td width="50%" valign="top">
       <a href="https://github.com/Gowrav-M/neuralops-platform"><img src="https://raw.githubusercontent.com/Gowrav-M/neuralops-platform/main/docs/assets/desktop-dashboard.png" alt="NeuralOps application dashboard" width="100%"></a>
       <h3>NeuralOps</h3>
-      <p>Control what an AI agent is allowed to do, require human approval when needed, and keep a record of its actions.</p>
+      <p>I built NeuralOps to explore how AI agents can act with controlled access. It lets teams limit permissions, approve risky actions and keep a record of what the agent did.</p>
       <p><sub>React · FastAPI</sub></p>
       <a href="https://github.com/Gowrav-M/neuralops-platform"><strong>View project ↗</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://gowrav.tech/"><img src="https://raw.githubusercontent.com/Gowrav-M/bharat-pulse-showcase/main/screenshots/map-view.png" alt="Bharat Pulse satellite map and incident dashboard" width="100%"></a>
       <h3>Bharat Pulse</h3>
-      <p>A map-based app for exploring civic issues and infrastructure incidents, with satellite imagery and risk analysis.</p>
+      <p>A live map of civic issues and infrastructure incidents across India. It brings citizen reports, public alerts, satellite imagery and risk analysis together.</p>
       <p><sub>React · TypeScript · Supabase</sub></p>
       <a href="https://gowrav.tech/"><strong>Try it live ↗</strong></a> · <a href="https://github.com/Gowrav-M/bharat-pulse-showcase">Showcase</a>
     </td>
@@ -42,14 +44,14 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
     <td width="50%" valign="top">
       <a href="https://github.com/Gowrav-M/satquery-ai-sih-2026-evidence"><img src="https://raw.githubusercontent.com/Gowrav-M/satquery-ai-sih-2026-evidence/main/demos/hero_01_water.png" alt="SatQuery AI satellite imagery and water analysis demo" width="100%"></a>
       <h3>SatQuery AI</h3>
-      <p>Our Team STARFORGE SIH 2026 project explores how AI can answer questions about satellite imagery, with measurements that can be checked.</p>
+      <p>Built with Team STARFORGE for Smart India Hackathon 2026. We use Sentinel-1 and Sentinel-2 imagery to answer questions about the Earth and calculate measurements that can be checked against the source data.</p>
       <p><sub>Sentinel-1/2 · Remote sensing · AI</sub></p>
       <a href="https://github.com/Gowrav-M/satquery-ai-sih-2026-evidence"><strong>See our work ↗</strong></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Gowrav-M/agentops-watchtower"><img src="https://raw.githubusercontent.com/Gowrav-M/agentops-watchtower/main/docs/assets/watchtower-report-preview.svg" alt="AgentOps Watchtower security report" width="100%"></a>
       <h3>AgentOps Watchtower</h3>
-      <p>A local tool to inspect MCP tools, see what AI agents are doing, and check for possible security risks.</p>
+      <p>I wanted a way to see what an AI agent actually did during a run. Watchtower inspects MCP tools, collects runtime traces and flags potential security risks.</p>
       <p><sub>TypeScript · MCP · OpenTelemetry</sub></p>
       <a href="https://github.com/Gowrav-M/agentops-watchtower"><strong>View project ↗</strong></a>
     </td>
@@ -58,14 +60,14 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
     <td width="50%" valign="top">
       <a href="https://github.com/Gowrav-M/EchoShare"><img src="https://raw.githubusercontent.com/Gowrav-M/EchoShare/main/Results/Maps.jpeg" alt="EchoShare pollution reports on a map" width="100%"></a>
       <h3>EchoShare</h3>
-      <p>A hackathon project where people can report pollution on a map and work together on environmental problems.</p>
+      <p>Our hackathon project for reporting pollution around lakes, rivers and other water bodies. People can pin a report to the map and coordinate with others in their community.</p>
       <p><sub>Next.js · PostgreSQL · Leaflet</sub></p>
       <a href="https://github.com/Gowrav-M/EchoShare"><strong>View project ↗</strong></a>
     </td>
     <td width="50%" valign="top">
-      <h3>More to explore</h3>
-      <p>I'm also experimenting with developer tools, AI security, machine learning, and financial software.</p>
-      <p>You'll find both work in progress and completed projects in my repositories.</p>
+      <h3>Other work</h3>
+      <p>My other repositories cover smaller experiments with AI security, finance and machine learning.</p>
+      <p>Some are early prototypes, while others are projects I continue to improve.</p>
       <a href="https://github.com/Gowrav-M?tab=repositories"><strong>Browse all repositories ↗</strong></a>
     </td>
   </tr>
@@ -75,10 +77,10 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
 
 | Project | What it does | |
 | :--- | :--- | :--- |
-| **VenueFlow Studio** | Plan cafés, restaurants and other commercial spaces in an interactive 3D editor. | [Open app ↗](https://venueflow-studio.vercel.app/) |
-| **Smart Attendance** | Manage attendance and academic operations in one place. | [Open app ↗](https://attendance.gowrav.tech/) |
-| **Bharat Pulse** | Explore civic data, incidents and maps. | [Open app ↗](https://gowrav.tech/) |
-| **My portfolio** | See more of my projects and the things I'm learning. | [Visit ↗](https://portfolio.gowrav.tech/) |
+| **VenueFlow Studio** | Design café, restaurant and retail layouts in 2D and 3D, then explore different arrangements. | [Open app ↗](https://venueflow-studio.vercel.app/) |
+| **Smart Attendance** | An offline-first attendance kiosk and student and faculty portal built around VTU's attendance rules. | [Open app ↗](https://attendance.gowrav.tech/) |
+| **Bharat Pulse** | Follow civic reports and explore incidents on an interactive map. | [Open app ↗](https://gowrav.tech/) |
+| **My portfolio** | A closer look at my work, projects and what I'm learning. | [Visit ↗](https://portfolio.gowrav.tech/) |
 
 ## Tools and languages
 
@@ -89,28 +91,28 @@ I published v0.4.0 on npm and used it to reproduce a real URL-joining bug report
 | **AI & maps** | Gemini, MCP, model evaluation, raster analysis and geospatial mapping |
 | **College & fundamentals** | C, Java, computer science and machine learning |
 
-I also use tools like GitHub Copilot, Claude Code, Codex, Gemini and Replit Agent to help me develop, debug and learn.
+I use GitHub Copilot, Claude Code, Codex, Gemini and Replit Agent throughout my projects, from exploring an idea to debugging and testing the code.
 
 <details>
 <summary><strong>More AI and developer tools</strong></summary>
 
-- [Agent Trust Center](https://github.com/Gowrav-M/agent-trust-center) — collect trust checks and use them in CI.
-- [Agent SkillGuard](https://github.com/Gowrav-M/agent-skillguard) — check where agent skills come from and approve them.
-- [Agent Cognicheck](https://github.com/Gowrav-M/agent-cognicheck) — local security scans and attack tests.
-- [Agent Endpoint Doctor](https://github.com/Gowrav-M/agent-endpoint-doctor) — check model endpoint compatibility.
-- [NIM Doctor](https://github.com/Gowrav-M/nim-doctor) — check NVIDIA NIM endpoints and readiness.
+- [Agent Trust Center](https://github.com/Gowrav-M/agent-trust-center) — combines security checks into one report that can run in CI.
+- [Agent SkillGuard](https://github.com/Gowrav-M/agent-skillguard) — reviews the source and permissions of agent skills before they are approved.
+- [Agent Cognicheck](https://github.com/Gowrav-M/agent-cognicheck) — scans MCP tools and agent skills for prompt injection and other security risks.
+- [Agent Endpoint Doctor](https://github.com/Gowrav-M/agent-endpoint-doctor) — tests model endpoints for tool calls, streaming and other agent requirements.
+- [NIM Doctor](https://github.com/Gowrav-M/nim-doctor) — checks whether NVIDIA NIM endpoints are ready to use in agent workflows.
 
 </details>
 
 <details>
 <summary><strong>Other projects and experiments</strong></summary>
 
-- [Personal Finance Management System](https://github.com/Gowrav-M/Personal-Finance-Management-System) — track transactions, forecast spending and find unusual activity.
-- [Financial Autopilot](https://github.com/Gowrav-M/financial-autopilot-agent) — an experimental local AI system for financial analysis.
-- [FeeMatch Ops](https://github.com/Gowrav-M/feematch-ops-local) — match and review fee payments.
-- [Machine Learning](https://github.com/Gowrav-M/Machine-learning) — regression experiments.
-- [ML2](https://github.com/Gowrav-M/ML2) — classification experiments.
-- [Autonomous Personal Finance AI](https://github.com/Gowrav-M/Autonomous-Personal-Finance-Al) — an AI Studio prototype.
+- [Personal Finance Management System](https://github.com/Gowrav-M/Personal-Finance-Management-System) — imports transactions from Gmail, tracks spending and flags unusual activity using ML.
+- [Financial Autopilot](https://github.com/Gowrav-M/financial-autopilot-agent) — a local multi-agent experiment for spending analysis and financial planning.
+- [FeeMatch Ops](https://github.com/Gowrav-M/feematch-ops-local) — helps coaching institutes reconcile payments with student fee records.
+- [Machine Learning](https://github.com/Gowrav-M/Machine-learning) — my experiments with single and multiple linear regression.
+- [ML2](https://github.com/Gowrav-M/ML2) — an Iris classification experiment using decision trees.
+- [Autonomous Personal Finance AI](https://github.com/Gowrav-M/Autonomous-Personal-Finance-Al) — an early personal finance prototype built in Google AI Studio.
 
 </details>
 
